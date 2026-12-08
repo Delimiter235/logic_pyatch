@@ -2,5 +2,5 @@
 .python-version
 
 # Pycache
-__pycache__/
+hello_algo/__pycache__/
 *.py[cod]
