@@ -1,2 +1,6 @@
 # Pyenv version file
 .python-version
+
+# Pycache
+__pycache__/
+*.py[cod]
