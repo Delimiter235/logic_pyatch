@@ -27,6 +27,8 @@ def insert(root: TreeNode | None, num: int) -> None:
     assert prev is not None
     node = TreeNode(num)
     if prev.val > num:
-        prev.left = node
+        #prev.left = node
+        pass  # to-fix
     else:
-        prev.right = node
+        #prev.right = node
+        pass  # to-fix

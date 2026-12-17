@@ -22,24 +22,24 @@ def level_order(root: TreeNode) -> list[int]:
     return res
 
 
-def depth_first_traversal(root: TreeNode, order="pre") -> list[int]:
-    def traversal(curr: TreeNode | None) -> None:
+def depth_first_traverse(root: TreeNode, order="pre") -> list[int]:
+    def traverse(curr: TreeNode | None) -> None:
         if curr is None:
             return None
         if order == "pre":
             res.append(curr.val)
-            traversal(curr.left)
-            traversal(curr.right)
+            traverse(curr.left)
+            traverse(curr.right)
         elif order == "in":
-            traversal(curr.left)
+            traverse(curr.left)
             res.append(curr.val)
-            traversal(curr.right)
+            traverse(curr.right)
         elif order == "post":
-            traversal(curr.left)
-            traversal(curr.right)
+            traverse(curr.left)
+            traverse(curr.right)
             res.append(curr.val)
     res, curr = [], root
-    traversal(curr)
+    traverse(curr)
     return res
 
 

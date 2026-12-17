@@ -2,7 +2,9 @@ from collections import deque
 from binary_tree import TreeNode
 
 
-def traverse_by_breadth(root: TreeNode) -> list:
+def traverse_by_breadth(root: TreeNode | None) -> list:
+    if not root:
+        return []
     res = []
     queue = deque()
     queue.append(root)
